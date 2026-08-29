@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+report/market_research_report.md
+report/history.json

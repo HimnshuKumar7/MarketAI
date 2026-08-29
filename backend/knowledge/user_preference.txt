@@ -1,0 +1,7 @@
+# Optional knowledge base
+#
+# This file is not currently wired into the CrewAI agents (see crew.py), but
+# is kept as a placeholder for anyone who wants to add project-specific
+# knowledge (e.g. company context, preferences, or domain notes) that the
+# agents can reference. See the CrewAI docs on "Knowledge" for how to use it:
+# https://docs.crewai.com/concepts/knowledge

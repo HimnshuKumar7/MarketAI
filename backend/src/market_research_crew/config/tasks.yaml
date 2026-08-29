@@ -1,0 +1,92 @@
+market_research_task:
+  description: >
+    Conduct concise, data-driven market research for the AI product idea: {product_idea}.
+    
+    Your analysis must include:
+    1. Market Size (TAM, SAM, SOM) and growth projections (CAGR).
+    2. Key industry trends and AI adoption patterns.
+    3. Regulatory and data privacy landscape.
+    4. Technology readiness and market maturity.
+    
+    Use web search to gather recent market data. Focus on high-signal data points.
+  expected_output: >
+    A crisp, structured market research summary (350-500 words) with:
+    - Market sizing (TAM, SAM, SOM)
+    - 3-4 Key market trends
+    - Regulatory & tech readiness highlights
+    - Bullet points with clear headings.
+  agent: market_research_Specialist
+
+competitive_intelligence_task:
+  description: >
+    Conduct competitive intelligence analysis for the AI product idea: {product_idea}.
+    
+    Analyze:
+    1. Direct and indirect competitors (identify 3-5 top players).
+    2. Feature comparison and market positioning.
+    3. Competitor weaknesses and underserved customer gaps.
+    4. Strategic opportunities for differentiation.
+    
+    Use web search to research real competitors.
+  expected_output: >
+    A concise competitive intelligence breakdown (350-500 words) with:
+    - Top 3-5 competitor profiles
+    - Competitor comparison summary
+    - Key market gaps & differentiation opportunities.
+  agent: competitive_intelligence_analyst
+
+customer_insights_task:
+  description: >
+    Develop targeted customer insights for the AI product idea: {product_idea}.
+    
+    Based on the market and competitive findings:
+    1. Define 2 primary target customer personas (role, goals, workflow).
+    2. Identify top customer pain points and current frustrations.
+    3. Map the core customer journey and value triggers.
+    4. Recommend the top 2-3 customer acquisition channels.
+  expected_output: >
+    A focused customer insights brief (350-500 words) with:
+    - 2 Primary customer personas
+    - Core pain points matrix
+    - High-impact acquisition channels.
+  agent: customer_insights_researcher
+
+product_strategy_task:
+  description: >
+    Develop a strategic product plan for the AI product idea: {product_idea}.
+    
+    Synthesizing all prior research:
+    1. Define the unique value proposition and core positioning.
+    2. MVP feature prioritization (Must-haves vs Post-MVP).
+    3. Defensibility strategy and competitive moats.
+    4. 3-phase high-level roadmap (MVP, Growth, Scale).
+  expected_output: >
+    A structured product strategy outline (400-600 words) with:
+    - Value proposition & positioning
+    - Prioritized MVP feature list
+    - 3-Phase roadmap summary & KPIs.
+  agent: product_strategy_advisor
+
+business_analyst_task:
+  description: >
+    Create the final comprehensive market research and business recommendation report for: {product_idea}.
+    
+    Synthesize all prior findings into a polished, professional business report:
+    1. Executive Summary & Opportunity Overview
+    2. Market Sizing & Competitive Landscape Summary
+    3. Target Customer & Value Proposition
+    4. Product Roadmap & Key MVP Features
+    5. Recommended Pricing Model & Revenue Streams
+    6. Key Risks & Mitigation Strategy
+    7. Final Go / No-Go Verdict with strategic next steps.
+  expected_output: >
+    A beautifully formatted Markdown report (800-1200 words) with:
+    - # Title & Executive Summary
+    - ## Market Size & Dynamics
+    - ## Competitive Landscape & Moats
+    - ## Target Customers & Personas
+    - ## Product Roadmap & MVP
+    - ## Pricing & Business Model
+    - ## Risk Analysis & Final Recommendation (Go / No-Go verdict)
+    Use clear markdown headings, bullet points, and clean formatting.
+  agent: business_analyst

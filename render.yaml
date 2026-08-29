@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: market-research-backend
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: MODEL
+        value: qwen/qwen3.8-27b
+      - key: SERPER_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        value: http://localhost:5173
+      - key: PYTHON_VERSION
+        value: 3.11.9
