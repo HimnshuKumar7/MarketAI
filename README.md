@@ -4,11 +4,11 @@
 
 **Team**
 
-| Name | Roll No. | Email |
-|------|----------|-------|
-| Himanshu Kumar | 230122020 | himanshu.2020@iitg.ac.in |
-| Vaibhav Sonowal | 230122062 | v.sonowal@iitg.ac.in |
-
+| Name | Roll No. |
+|------|----------|
+| Himanshu Kumar | 230122020 |
+| Vaibhav Sonowal | 230122062 |
+| Lavudya Akhil | 230122026 |
 ---
 
 ## ✨ What It Does
