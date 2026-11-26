@@ -9,8 +9,12 @@ market_research_task:
     4. Technology readiness and market maturity.
     
     Use web search to gather recent market data. Focus on high-signal data points.
+
+    STRICT OUTPUT LIMIT: Keep your entire final response between 250 and 350 words
+    (never exceed 350 words) so it fits safely within the model token limit without
+    truncation. Use concise bullet points and ensure every section finishes completely.
   expected_output: >
-    A crisp, structured market research summary (350-500 words) with:
+    A crisp, structured market research summary (250-350 words, strict max 350 words) with:
     - Market sizing (TAM, SAM, SOM)
     - 3-4 Key market trends
     - Regulatory & tech readiness highlights
@@ -28,8 +32,12 @@ competitive_intelligence_task:
     4. Strategic opportunities for differentiation.
     
     Use web search to research real competitors.
+
+    STRICT OUTPUT LIMIT: Keep your entire final response between 250 and 350 words
+    (never exceed 350 words) so it fits safely within the model token limit without
+    truncation. Keep competitor profiles brief and ensure every section finishes completely.
   expected_output: >
-    A concise competitive intelligence breakdown (350-500 words) with:
+    A concise competitive intelligence breakdown (250-350 words, strict max 350 words) with:
     - Top 3-5 competitor profiles
     - Competitor comparison summary
     - Key market gaps & differentiation opportunities.
@@ -44,8 +52,12 @@ customer_insights_task:
     2. Identify top customer pain points and current frustrations.
     3. Map the core customer journey and value triggers.
     4. Recommend the top 2-3 customer acquisition channels.
+
+    STRICT OUTPUT LIMIT: Keep your entire final response between 250 and 350 words
+    (never exceed 350 words) so it fits safely within the model token limit without
+    truncation. Use tight, high-signal bullets and ensure every section finishes completely.
   expected_output: >
-    A focused customer insights brief (350-500 words) with:
+    A focused customer insights brief (250-350 words, strict max 350 words) with:
     - 2 Primary customer personas
     - Core pain points matrix
     - High-impact acquisition channels.
@@ -60,8 +72,12 @@ product_strategy_task:
     2. MVP feature prioritization (Must-haves vs Post-MVP).
     3. Defensibility strategy and competitive moats.
     4. 3-phase high-level roadmap (MVP, Growth, Scale).
+
+    STRICT OUTPUT LIMIT: Keep your entire final response between 300 and 400 words
+    (never exceed 400 words) so it fits safely within the model token limit without
+    truncation. Be concise and ensure every section finishes completely.
   expected_output: >
-    A structured product strategy outline (400-600 words) with:
+    A structured product strategy outline (300-400 words, strict max 400 words) with:
     - Value proposition & positioning
     - Prioritized MVP feature list
     - 3-Phase roadmap summary & KPIs.
@@ -79,8 +95,13 @@ business_analyst_task:
     5. Recommended Pricing Model & Revenue Streams
     6. Key Risks & Mitigation Strategy
     7. Final Go / No-Go Verdict with strategic next steps.
+
+    STRICT OUTPUT LIMIT: Keep your entire final report between 550 and 700 words
+    (never exceed 700 words) so it fits safely within the model's 1,500-token output
+    limit without overflowing or truncating. Keep each section crisp (70-100 words each)
+    and ensure the final Go / No-Go Verdict and next steps are fully completed.
   expected_output: >
-    A beautifully formatted Markdown report (800-1200 words) with:
+    A beautifully formatted Markdown report (550-700 words, strict max 700 words) with:
     - # Title & Executive Summary
     - ## Market Size & Dynamics
     - ## Competitive Landscape & Moats
@@ -88,5 +109,5 @@ business_analyst_task:
     - ## Product Roadmap & MVP
     - ## Pricing & Business Model
     - ## Risk Analysis & Final Recommendation (Go / No-Go verdict)
-    Use clear markdown headings, bullet points, and clean formatting.
+    Use clear markdown headings, concise bullet points, and clean formatting without exceeding 700 words.
   agent: business_analyst
